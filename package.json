@@ -1,0 +1,31 @@
+{
+  "name": "magpie-mc-loud-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "把中国移动云盘内置 AI 接进 magpie：贴令牌登录、账号实有模型、转发对话与额度卡片。整条代理链内嵌，不占端口、不需要另跑服务。",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib.mjs",
+    "server.mjs"
+  ],
+  "//": "server.mjs 是上游 https://github.com/lzp665/mc-loud-proxy 的原样 vendored 副本；只用到它导出的 dispatch/CFG/persistConfig/parseAuthorization。上游更新时覆盖同目录即可。",
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "mc-loud-proxy",
+    "mcloud",
+    "china-mobile-cloud",
+    "provider",
+    "opencode-plugin"
+  ],
+  "magpie": {
+    "name": "中国移动云盘 AI",
+    "summary": {
+      "zh": "把中国移动云盘内置 AI 接进 magpie：在 magpie 里登录一次即可，令牌、模型、对话、额度全内嵌，不需要另跑服务。",
+      "en": "Bring China Mobile Cloud AI into magpie: sign in inside magpie once. Token, models, chat and quota are all embedded — no separate service, no port to configure."
+    },
+    "maxConcurrency": 2
+  }
+}
