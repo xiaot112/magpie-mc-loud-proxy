@@ -1,0 +1,10 @@
+# 运行时生成的文件：含 Authorization / userId / 会话绑定，绝不入库
+config.json
+sessions.json
+config.json.tmp
+identity.txt
+logs/
+*.log
+
+# 本地试玩用
+node_modules/
